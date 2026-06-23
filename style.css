@@ -1,0 +1,208 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #202124; 
+    color: #e8eaed; 
+}
+
+a {
+    text-decoration: none;
+    color: #bdc1c6;
+}
+
+header {
+    width: 100%;
+    height: 60px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+}
+
+header nav {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.icono_apps {
+    width: 30px;
+    height: 30px;
+    padding: 4px;           
+    border-radius: 4px;
+}
+
+.icono_apps:hover {
+   background-color: rgba(201, 201, 201, 0.2); 
+}
+
+.icono_apps_perfil {
+    width: 35px;
+    height: 35px;
+    padding: 4px;
+    border-radius: 50px;  
+}
+
+.icono_apps_perfil:hover {
+   background:  linear-gradient(to right, #4285f4, #9b72cb, #d96a70) border-box;
+}
+
+header nav .nav-right-section {
+    width: 250px;
+    height: auto;
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+}
+
+header nav .nav-right-section li {
+    margin-right: 13px;
+}
+
+main {
+    height: 480px;
+    display: flex;
+    margin-top: 75px;
+    flex-direction: column;
+    align-items: center;
+}
+
+main .main-logo {
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+}
+
+main .main-logo img {
+    width: 272px;
+    filter: drop-shadow(0px 0px 1px white);
+}
+
+main .main-input {
+    width: 650px;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    background-color: transparent;
+}
+
+main .main-input-container {
+    width: 600px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    border-radius: 100px;
+    border: 1px solid #5f6368;
+}
+
+main .main-input-container:hover {
+    background-color: #303134;
+    border-color: transparent;
+    box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+}
+
+main .main-input-container input {
+    flex: 1;
+    height: 40px;
+    border: none;
+    outline: none;
+    padding-left: 10px;
+    background-color: transparent;
+    color: white;
+}
+
+main .main-input-container .search-icon {
+    width: 20px;
+    height: 20px;
+    margin-left: 15px; 
+    background-image: url("https://www.gstatic.com/images/icons/material/system/2x/search_grey600_24dp.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+main .main-input-container a {
+    width: 60px;
+    height: 24px;
+    margin-right: 10px;
+    background-image: 
+        url("https://www.gstatic.com/images/branding/googlemic/2x/googlemic_color_24dp.png"),
+        url("https://www.gstatic.com/images/icons/material/system/2x/photo_camera_grey600_24dp.png");
+    background-position: left, right;
+    background-size: 20px;
+    background-repeat: no-repeat;
+}
+
+.ia-button {
+    margin-left: 10px;
+    margin-right: 15px;
+    padding: 5px 15px;
+    border-radius: 20px;
+    border: 2px solid transparent;
+    color: white;
+    background: linear-gradient(#202124, #202124) padding-box;
+    cursor: pointer;
+}
+
+.ia-button:hover{
+    background:  linear-gradient(to right, #4285f4, #9b72cb, #d96a70) border-box;
+}
+
+main .main-buttons {
+    width: 512px;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+main .main-buttons div {
+    display: inline-block;
+}
+
+main .main-buttons div button {
+    height: 36px;
+    background-color: #303134; 
+    border: 1px solid #303134;
+    font-size: 14px;
+    color: #e8eaed;
+    border-radius: 4px;
+    padding: 0 16px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+main .main-buttons div button:hover {
+    border: 1px solid #c6c6c6;
+    box-shadow: 0px 1px 1px rgba(0,0,0,0.1);
+    color: #e8eaed ;
+    background-color: #303134;
+}
+
+footer {
+    width: 100%;
+    background-color: #171717; 
+    position: absolute;
+    bottom: 0;
+}
+
+footer p {
+    color: #bdc1c6;
+    border-bottom: 1px solid #3c4043;
+    padding: 15px 30px;
+}
+
+footer ul {
+    list-style: none;
+    display: flex;
+    padding: 15px 20px;
+    justify-content: space-around;
+}
+
+footer a {
+    color: #bdc1c6;
+}
